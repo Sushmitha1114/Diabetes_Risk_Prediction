@@ -1,0 +1,18 @@
+<!-- templates/result.html -->
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Prediction Result</title>
+<link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+<div class="container">
+<h1>Prediction Result</h1>
+<p>Prediction: <strong>{{ 'Diabetes' if result.prediction == 1 else 'No Diabetes' }}</strong></p>
+<p>Probability of Diabetes: <strong>{{ result.probability * 100 }}%</strong></p>
+<a href="/">Try another</a>
+</div>
+</body>
+</html>
